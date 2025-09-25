@@ -1,0 +1,17 @@
+{
+  "name": "shopify-pricelist-update",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "sync-prices": "node sync-prices.js"
+  },
+  "engines": {
+    "node": ">=18.17.0"
+  },
+  "dependencies": {
+    "@shopify/shopify-api": "latest",
+    "dotenv": "16.4.5",
+    "googleapis": "136.0.0"
+  }
+}
